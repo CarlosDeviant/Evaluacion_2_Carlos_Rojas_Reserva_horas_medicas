@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Hora Médica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <div class="encabezado-pagina">
+            <span class="icono-medico"></span>
+            <h1>Reserva de Hora Médica</h1>
+        </div>
+
+        <form id="formReserva">
+
+            
+            <div class="seccion">
+                <h2 class="seccion-titulo">Datos del Paciente</h2>
+
+                <div class="grupo">
+                    <label for="nombrePaciente">Nombre Completo</label>
+                    <input type="text" id="nombrePaciente" placeholder="Ej: María González" maxlength="60">
+                </div>
+
+                <div class="grupo">
+                    <label for="rut">RUT</label>
+                    <input type="text" id="rut" placeholder="Ej: 12.345.678-9" maxlength="12">
+                </div>
+
+                <div class="grupo">
+                    <label for="telefono">Teléfono de Contacto</label>
+                    <input type="tel" id="telefono" placeholder="Ej: +56 9 1234 5678" maxlength="15">
+                </div>
+
+                <div class="grupo">
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" placeholder="ejemplo@correo.com">
+                </div>
+            </div>
+
+            
+            <div class="seccion">
+                <h2 class="seccion-titulo">Datos de la Cita</h2>
+
+                <div class="grupo">
+                    <label for="especialidad">Especialidad</label>
+                    <select id="especialidad">
+                        <option value="">Seleccione especialidad</option>
+                        <option value="Medicina General">Medicina General</option>
+                        <option value="Pediatría">Pediatría</option>
+                        <option value="Traumatología">Traumatología</option>
+                        <option value="Oftalmología">Oftalmología</option>
+                        <option value="Dermatología">Dermatología</option>
+                        <option value="Ginecología">Ginecología</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label for="medico">Médico</label>
+                    <select id="medico">
+                        <option value="">Seleccione especialidad primero</option>
+                    </select>
+                </div>
+
+                <div class="fila-doble">
+                    <div class="grupo">
+                        <label for="fechaCita">Fecha de la Cita</label>
+                        <input type="date" id="fechaCita">
+                    </div>
+
+                    <div class="grupo">
+                        <label for="horario">Horario</label>
+                        <select id="horario">
+                            <option value="">Seleccione horario</option>
+                            <option value="08:00">08:00</option>
+                            <option value="08:30">08:30</option>
+                            <option value="09:00">09:00</option>
+                            <option value="09:30">09:30</option>
+                            <option value="10:00">10:00</option>
+                            <option value="10:30">10:30</option>
+                            <option value="11:00">11:00</option>
+                            <option value="11:30">11:30</option>
+                            <option value="14:00">14:00</option>
+                            <option value="14:30">14:30</option>
+                            <option value="15:00">15:00</option>
+                            <option value="15:30">15:30</option>
+                            <option value="16:00">16:00</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grupo">
+                    <label for="prevision">Previsión</label>
+                    <select id="prevision">
+                        <option value="">Seleccione previsión</option>
+                        <option value="FONASA A">FONASA A</option>
+                        <option value="FONASA B">FONASA B</option>
+                        <option value="FONASA C">FONASA C</option>
+                        <option value="FONASA D">FONASA D</option>
+                        <option value="ISAPRE">ISAPRE</option>
+                        <option value="Particular">Particular</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label for="motivo">Motivo de Consulta</label>
+                    <textarea id="motivo" placeholder="Describa brevemente el motivo de su consulta..." maxlength="200" rows="3"></textarea>
+                </div>
+            </div>
+
+            <div id="errores"></div>
+
+            <button type="button" id="btnReservar">Confirmar Reserva</button>
+
+        </form>
+
+    </div>
+
+    <script src="formulario.js"></script>
+
+</body>
+</html>
